@@ -1,0 +1,11 @@
+{
+  "name": "neurovideo-prompt-generator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:web": "node scripts/build-web-bundle.mjs",
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Студия видеопромптов",
+  "short_name": "Prompt Studio",
+  "description": "Генератор EN/RU промптов для нейровидео с фиксацией стилистики.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "./icons/prompt-studio.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Prompt Studio">
+  <rect width="512" height="512" rx="112" fill="#050505"/>
+  <path d="M108 350V162c0-29.8 24.2-54 54-54h188c29.8 0 54 24.2 54 54v188c0 29.8-24.2 54-54 54H162c-29.8 0-54-24.2-54-54Z" fill="#101014" stroke="#d7b56d" stroke-width="18"/>
+  <path d="M166 328l52-144 38 92 28-58 62 110" fill="none" stroke="#87cbd2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="176" r="28" fill="#d7b56d"/>
+  <path d="M144 118l54-48M368 394l42 48M388 122l44-44M120 390l-42 42" stroke="#4aa57e" stroke-width="18" stroke-linecap="round"/>
+</svg>

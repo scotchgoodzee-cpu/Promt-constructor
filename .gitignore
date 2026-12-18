@@ -1,0 +1,6 @@
+node_modules/
+dist-web/
+app.bundle.js
+.env
+.env.*
+.DS_Store
